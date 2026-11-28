@@ -172,6 +172,7 @@ export default function DroneProject() {
         </div>
 
         <div className="project-nav">
+          <Link to="/projects/crab" className="nav-btn nav-btn-secondary">← Previous: CRAB Robotic Boat</Link>
           <Link to="/projects/indy" className="nav-btn">
             Next: Indy Autonomous Challenge →
           </Link>

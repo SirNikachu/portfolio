@@ -94,6 +94,12 @@ export const services = [
 
 export const dataportfolio = [
   {
+    img: `${process.env.PUBLIC_URL}/media/crab_side.jpg`,
+    description:
+      "C.R.A.B. Robotic Boat (MITRE) – RC boat with a servo-driven forklift lift and Arduino tank-drive control for hoarding balls on a goal platform.",
+    link: "/projects/crab",
+  },
+  {
     img: "https://oscarliang.com/wp-content/uploads/2017/11/holybro-kopis-1-racing-drone-mini-quad-fpv-with-props.jpg",
     description:
       "Autonomous Drone Localization – Real-time OptiTrack-based indoor positioning framework with sub-millimeter accuracy.",

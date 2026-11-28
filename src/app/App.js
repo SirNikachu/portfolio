@@ -18,6 +18,7 @@ import IndyProject from "../pages/projects/IndyProject";
 import AnkiProject from "../pages/projects/AnkiProject";
 import GraceProject from "../pages/projects/GraceProject";
 import CombatRobotProject from "../pages/projects/CombatRobotProject";
+import CrabProject from "../pages/projects/CrabProject";
 
 function App() {
   const location = useLocation();
@@ -34,6 +35,7 @@ function App() {
             <Route path="/portfolio" element={<Portfolio />} />
 
             {/* Project subpages */}
+            <Route path="/projects/crab" element={<CrabProject />} />
             <Route path="/projects/drone" element={<DroneProject />} />
             <Route path="/projects/indy" element={<IndyProject />} />
             <Route path="/projects/anki" element={<AnkiProject />} />
